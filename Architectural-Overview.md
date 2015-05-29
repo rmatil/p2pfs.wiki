@@ -2,7 +2,7 @@ Architectural overview
 ======================
 
 
-![p2pfs.png](https://bitbucket.org/repo/aA44GK/images/744782660-p2pfs.png)
+![architectural overview](images/p2pfs.png)
 
 
 
