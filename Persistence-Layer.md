@@ -3,7 +3,7 @@ Persistence
 
 
 
-![path-persistence.png](https://bitbucket.org/repo/aA44GK/images/108707251-path-persistence.png)
+![Path Persistence](images/path-persistence.png)
 
 We store currently two different main elements in the DHT. On the first hand, it is the data of a file which always gets stored on the key generated of hashing its path (this leads also to consistency while overwriting, renaming, etc). But to allow a fast overview, which elements are saved already in the DHT (e.g. for the `SyncFileEventListener`) we store also the paths of the files. This information is stored on the location key (by us called `masterLocationKey` and configured [here](https://bitbucket.org/raccc/comsys_challenge_task/src/baa3c44d7fc466e239987df02fcdad177f0ab9e1/src/net/f4fs/config/Config.java?at=master#cl-71)). 
 
