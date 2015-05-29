@@ -2,22 +2,22 @@ Installation
 ===========
 
 ## Requirements
-This project requires FUSE to be installed on the running machine. See [Install FUSE](https://bitbucket.org/raccc/comsys_challenge_task/wiki/install-fuse-jna) for how to do this.
+This project requires FUSE to be installed on the running machine. See [Install FUSE](https://github.com/rmatil/p2pfs/wiki/Install-Fuse) for how to do this.
 
 ## Current project build
 The current `jar` file of this project is located in `target/group3-0.0.1-SNAPSHOT-jar-with-dependencies.jar`
 
 ## Deployment
-Use [`setup.sh`](https://bitbucket.org/raccc/comsys_challenge_task/src/baa3c44d7fc466e239987df02fcdad177f0ab9e1/setup.sh?at=master) file to deploy this project to a list of IP addresses using `ssh`, `scp` and a RSA private key for all devices.
+Use [`setup.sh`](https://github.com/rmatil/p2pfs/blob/master/setup.sh) file to deploy this project to a list of IP addresses using `ssh`, `scp` and a RSA private key for all devices.
 
 # Architecture
 
 * [Bootstrap Server](https://bitbucket.org/rmatil/comsys_bootstrap_server/overview)
-* [Architectural Overview](https://bitbucket.org/raccc/comsys_challenge_task/wiki/architectural-overview)
-* [Persistence Layer](https://bitbucket.org/raccc/comsys_challenge_task/wiki/persistence)
-* [Version Archiver and Conflict Resolution Strategy](https://bitbucket.org/raccc/comsys_challenge_task/wiki/version-archiver)
-* [Lazy Loading of Files](https://bitbucket.org/raccc/comsys_challenge_task/wiki/lazy-loading)
-* [Filename conventions](https://bitbucket.org/raccc/comsys_challenge_task/wiki/filename-conventions)
+* [Architectural Overview](https://github.com/rmatil/p2pfs/wiki/Architectural-Overview)
+* [Persistence Layer](https://github.com/rmatil/p2pfs/wiki/Persistence-Layer)
+* [Version Archiver and Conflict Resolution Strategy](https://github.com/rmatil/p2pfs/wiki/Version-Archiver)
+* [Lazy Loading of Files](https://github.com/rmatil/p2pfs/wiki/Lazy-Loading)
+* [Filename conventions](https://github.com/rmatil/p2pfs/wiki/Filename-Conventions)
 
 # Setup project for developing
 
@@ -27,7 +27,7 @@ you have to build FuseJna from source. However, we did that already, and the cor
 `jar` file is included in `lib/fuse-jna-1.0.3-uber.jar`. 
 
 
-* Clone Project: `git clone git@bitbucket.org:raccc/comsys_challenge_task.git`
+* Clone Project: `git clone https://github.com/rmatil/p2pfs.git`
 * In Eclipse make sure, you have the `m2e` plugin installed.
 * Import the repo as Maven Project
 * You may have to install FuseJna in version `1.0.3` to your local repo by executing the following:
@@ -36,4 +36,4 @@ you have to build FuseJna from source. However, we did that already, and the cor
 
 Once you have set up the project, you may want to consider the following links:
 
-* [How to create an Uber JAR with all project dependencies](https://bitbucket.org/raccc/comsys_challenge_task/wiki/Create%20an%20Uber%20JAR%20with%20all%20project%20dependencies)
+* [How to create an Uber JAR with all project dependencies](https://github.com/rmatil/p2pfs/wiki/How-to-create-a-Uber-Jar)
