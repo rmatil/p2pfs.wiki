@@ -30,7 +30,7 @@ you have to build FuseJna from source. However, we did that already, and the cor
 * Clone Project: `git clone https://github.com/rmatil/p2pfs.git`
 * In Eclipse make sure, you have the `m2e` plugin installed.
 * Import the repo as Maven Project
-* You may have to install FuseJna in version `1.0.3` to your local repo by executing the following:
+* You may have to install [FuseJna](https://github.com/EtiennePerot/fuse-jna) in version `1.0.3` to your local repo by executing the following:
   `mvn install:install-file -Dfile=path/to/fuse-jna-1.0.3-uber.jar -DgroupId=net.fusejna -DartifactId=fuse-jna -Dversion=1.0.3 -Dpackaging=jar`
   FuseJna in version `1.0.3` is located in the projects path `lib/fuse-jna-1.0.3-uber.jar`.
 
