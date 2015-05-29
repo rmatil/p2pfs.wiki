@@ -1,13 +1,13 @@
 Installation
 ===========
 
-## Requirements
+### Requirements
 This project requires FUSE to be installed on the running machine. See [Install FUSE](https://github.com/rmatil/p2pfs/wiki/Install-Fuse) for how to do this.
 
-## Current project build
+### Current project build
 The current `jar` file of this project is located in `target/group3-0.0.1-SNAPSHOT-jar-with-dependencies.jar`
 
-## Deployment
+### Deployment
 Use [`setup.sh`](https://github.com/rmatil/p2pfs/blob/master/setup.sh) file to deploy this project to a list of IP addresses using `ssh`, `scp` and a RSA private key for all devices.
 
 # Architecture
