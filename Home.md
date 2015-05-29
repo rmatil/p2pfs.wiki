@@ -12,7 +12,7 @@ Use [`setup.sh`](https://github.com/rmatil/p2pfs/blob/master/setup.sh) file to d
 
 # Architecture
 
-* [Bootstrap Server](https://bitbucket.org/rmatil/comsys_bootstrap_server/overview)
+* [Bootstrap Server](https://github.com/rmatil/p2pfs-bootstrap-server)
 * [Architectural Overview](https://github.com/rmatil/p2pfs/wiki/Architectural-Overview)
 * [Persistence Layer](https://github.com/rmatil/p2pfs/wiki/Persistence-Layer)
 * [Version Archiver and Conflict Resolution Strategy](https://github.com/rmatil/p2pfs/wiki/Version-Archiver)
